@@ -23,7 +23,7 @@ const insecureSignature = "insecure"
 // Generate generates the imgproxy URL.
 func (i *ImgproxyURLData) Generate(uri string) (string, error) {
 	if i.cfg.EncodePath {
-		uri = base64.RawStdEncoding.EncodeToString([]byte(uri))
+		uri = base64.RawURLEncoding.EncodeToString([]byte(uri))
 	} else {
 		uri = "plain/" + uri
 	}
