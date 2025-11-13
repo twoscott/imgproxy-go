@@ -1,4 +1,4 @@
-module github.com/unitedwardrobe/imgproxy-go
+module github.com/twoscott/imgproxy-go
 
 go 1.18
 
